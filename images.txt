@@ -15,4 +15,5 @@
 # vllm/vllm:v0.34.0  (已转存: registry.cn-hangzhou.aliyuncs.com/xiaobin_docker/vllm:v0.34.0 / 10.24.10.61:20405/vllm:v0.34.0, 2026-11-23 同步完成)
 # golang:1.23-bookworm
 # debian:bookworm-slim
-lmsysorg/sgl-router:nightly
+# lmsysorg/sgl-router:nightly
+lmsysorg/sglang:v1.0.0-cu130
