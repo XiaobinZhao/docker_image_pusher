@@ -16,4 +16,5 @@
 # golang:1.23-bookworm
 # debian:bookworm-slim
 # lmsysorg/sgl-router:nightly
-lmsysorg/sglang:v1.0.0-cu130
+# lmsysorg/sglang:v1.0.0-cu130
+weili0234/flashstates-vllm:v0.1.0-b200
